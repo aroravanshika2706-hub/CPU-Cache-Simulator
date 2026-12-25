@@ -1,0 +1,5 @@
+cachesim
+run_tests
+*.exe
+traces/row.trace
+traces/column.trace

@@ -1,0 +1,5 @@
+# small example: direct-mapped conflict
+R 0x00
+R 0x04
+R 0x40
+W 0x00
